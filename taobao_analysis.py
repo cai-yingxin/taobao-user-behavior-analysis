@@ -108,3 +108,10 @@ plt.savefig("user_segment.png", dpi=300, bbox_inches="tight")
 plt.close()
 
 print("\n✅ 全部分析完成，图片已经保存到文件夹！")
+print("===== 分析结论汇总 =====")
+print(f"总 PV：{pv}")
+print(f"总 UV：{uv}")
+print(f"浏览→下单转化率：{purchase_rate:.2%}")
+print("流量高峰集中在晚上 20:00-23:00，适合投放促销")
+print("大量用户只浏览不转化，建议针对加购未下单用户做召回")
+
