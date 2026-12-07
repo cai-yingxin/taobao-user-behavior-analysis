@@ -4,11 +4,11 @@
 This project analyzes public Taobao user behavior dataset from Alibaba Tianchi. It builds user behavior funnel, discovers traffic patterns and segments users, to identify high-value users and churn-risk users and provide operational recommendations.
 
 ## Dataset
--Source：Alibaba Tianchi UserBehavior Dataset（抽样子集，10万条）
--Time range：2017-11-24 ~ 2017-12-03
--Fields：user_id, item_id, category_id, behavior_type, timestamp
--Data volume：100,000 records
--Note：原始完整数据集体量巨大，仓库上传抽样子集用于演示，完整原始数据可在天池平台下载。
+ - Source：Alibaba Tianchi UserBehavior Dataset（抽样子集，10万条）
+ - Time range：2017-11-24 ~ 2017-12-03
+ - Fields：user_id, item_id, category_id, behavior_type, timestamp
+ - Data volume：100,000 records
+ - Note：原始完整数据集体量巨大，仓库上传抽样子集用于演示，完整原始数据可在天池平台下载。
 
 ## Tech Stack
 Python, Pandas, Matplotlib, Seaborn
