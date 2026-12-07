@@ -35,10 +35,9 @@ Python, Pandas, Matplotlib, Seaborn
    沉睡用户数量最多，可以设计优惠券、商品推送做用户召回。
 
 ## Visualization
-![用户行为漏斗图](funnel.png)
-![小时活跃度分布](hour_activity.png)
-![用户分群结果](user_segment.png)
-
+![Daily PV Trend](daily_pv.png)
+![Hourly Activity](hour_pv.png)
+![User Segmentation Result](user_segment.png)
 
 ## How to run
 Install dependencies
