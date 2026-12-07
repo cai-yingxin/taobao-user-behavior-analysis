@@ -36,8 +36,9 @@ Python, Pandas, Matplotlib, Seaborn
 
 ## Visualization
 ![用户行为漏斗图](funnel.png)
-![小时活跃度分布](小时活跃度分布.png)
-![用户分群结果](用户行为漏斗图.png)
+![小时活跃度分布](hour_activity.png)
+![用户分群结果](user_segment.png)
+
 
 ## How to run
 Install dependencies
