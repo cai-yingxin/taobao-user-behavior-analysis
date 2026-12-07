@@ -34,6 +34,8 @@ uv = df[df["behavior_type"] == "pv"]["user_id"].nunique()
 cart_cnt = df[df["behavior_type"] == "cart"].shape[0]
 fav_cnt = df[df["behavior_type"] == "fav"].shape[0]
 buy_cnt = df[df["behavior_type"] == "buy"].shape[0]
+purchase_rate = 2101 / 89709
+
 
 print(f"\nPV(浏览量): {pv}")
 print(f"UV(独立访客): {uv}")
