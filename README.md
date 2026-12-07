@@ -18,3 +18,7 @@ Python | Pandas | Matplotlib | Seaborn
 
 ## 运行方式
 1. 安装依赖
+pip install pandas numpy matplotlib seaborn
+2. 运行脚本
+python taobao_analysis.py
+
