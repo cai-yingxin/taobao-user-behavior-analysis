@@ -4,11 +4,11 @@
 This project analyzes public Taobao user behavior dataset from Alibaba Tianchi. It builds user behavior funnel, discovers traffic patterns and segments users, to identify high-value users and churn-risk users and provide operational recommendations.
 
 ## Dataset
-- Source：Alibaba Tianchi UserBehavior Dataset（抽样子集，10万条）
-- Time range：2017-11-24 ~ 2017-12-03
-- Fields：user_id, item_id, category_id, behavior_type, timestamp
-- Data volume：100,000 records
-- Note：原始完整数据集体量巨大，仓库上传抽样子集用于演示，完整原始数据可在天池平台下载。
+Source：Alibaba Tianchi UserBehavior Dataset（抽样子集，10万条）
+Time range：2017-11-24 ~ 2017-12-03
+Fields：user_id, item_id, category_id, behavior_type, timestamp
+Data volume：100,000 records
+Note：原始完整数据集体量巨大，仓库上传抽样子集用于演示，完整原始数据可在天池平台下载。
 
 ## Tech Stack
 Python, Pandas, Matplotlib, Seaborn
@@ -25,14 +25,14 @@ Python, Pandas, Matplotlib, Seaborn
 2. PV（浏览量）：89709，UV（独立访客）：980
 3. 浏览 → 加购转化率：6.07%；加购 → 下单转化率：38.58%；浏览 → 下单转化率：2.34%
 4. 用户分群结果：
-   - 低价值沉睡用户：239 人
-   - 高价值用户：163 人
-   - 新/唤醒用户：140 人
-   - 流失高频率用户：129 人
+   低价值沉睡用户：239 人
+   高价值用户：163 人
+   新/唤醒用户：140 人
+   流失高频率用户：129 人
 5. 业务解读：
-   - 最大流失发生在【浏览→加购】环节，大量用户只浏览不加入购物车，是主要转化瓶颈；
-   - 一旦用户加入购物车，后续下单转化表现较好；
-   - 沉睡用户数量最多，可以设计优惠券、商品推送做用户召回。
+   最大流失发生在【浏览→加购】环节，大量用户只浏览不加入购物车，是主要转化瓶颈；
+   一旦用户加入购物车，后续下单转化表现较好；
+   沉睡用户数量最多，可以设计优惠券、商品推送做用户召回。
 
 ## Visualization
 ![用户行为漏斗图](funnel.png)
